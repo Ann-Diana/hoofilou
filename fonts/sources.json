@@ -1,0 +1,43 @@
+{
+  "retrieved": "2026-10-26T08:05:49.7498861Z",
+  "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "source": "Google Fonts original variable TTF, unchanged; no conversion or subsetting",
+  "files": [
+    {
+      "file": "Baloo2.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/e7db6ca603fd4862010383ff17ffd6cc4ffac1c0/ofl/baloo2/Baloo2%5Bwght%5D.ttf",
+      "bytes": 683200,
+      "sha256": "d47a6852548059b1db49a1319d06d499d546c3fa2237cf9eee9c43c8abb025c2"
+    },
+    {
+      "file": "baloo2-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/e7db6ca603fd4862010383ff17ffd6cc4ffac1c0/ofl/baloo2/OFL.txt",
+      "bytes": 4384,
+      "sha256": "ad09b05dc8bc678c9daf7c4c5f7ef1f55e5726127f4330b2e98e40b9dffcb860"
+    },
+    {
+      "file": "baloo2-METADATA.pb",
+      "url": "https://raw.githubusercontent.com/google/fonts/e7db6ca603fd4862010383ff17ffd6cc4ffac1c0/ofl/baloo2/METADATA.pb",
+      "bytes": 1021,
+      "sha256": "75ee7c6bd15a6981db588fa89f74eebe0c7fa292843e3f1263905118da2a0caf"
+    },
+    {
+      "file": "Outfit.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/e7db6ca603fd4862010383ff17ffd6cc4ffac1c0/ofl/outfit/Outfit%5Bwght%5D.ttf",
+      "bytes": 110884,
+      "sha256": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade"
+    },
+    {
+      "file": "outfit-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/e7db6ca603fd4862010383ff17ffd6cc4ffac1c0/ofl/outfit/OFL.txt",
+      "bytes": 4389,
+      "sha256": "c676351bf8576b9aba743cd5eaa8c0e7ee0d51f805d720447b4df4ddb6a2e416"
+    },
+    {
+      "file": "outfit-METADATA.pb",
+      "url": "https://raw.githubusercontent.com/google/fonts/e7db6ca603fd4862010383ff17ffd6cc4ffac1c0/ofl/outfit/METADATA.pb",
+      "bytes": 835,
+      "sha256": "4cd9d2154f15495ca97de561060d535eaba9f7007be4a87e40f3b58ea8111cf2"
+    }
+  ]
+}

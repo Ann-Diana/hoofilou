@@ -1,0 +1,262 @@
+{
+  "format": 1,
+  "game": "Hoofilou",
+  "version": "0.1.0",
+  "candidate": "pages-mobile-21-production-final",
+  "variant": "production",
+  "base": "/hoofilou/",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "assets/GLTFLoader-2SkzYP8J.js",
+      "bytes": 44801,
+      "sha256": "4a7a9ada48b4e86d1c1f905d2925611e7065f1357bd68aac7f116655a8d8e253"
+    },
+    {
+      "path": "assets/index-CJDFwnWX.js",
+      "bytes": 2797,
+      "sha256": "3c2dc56d894197b01a3aa896d22364137b365454fb0bd79b94725733815895f5"
+    },
+    {
+      "path": "assets/main-CzidPGZO.js",
+      "bytes": 896471,
+      "sha256": "9ccc76da19abf02d2df24c564643761151bee3381876a0fabb061fdd9941d092"
+    },
+    {
+      "path": "assets/main-DqmJBu5Q.css",
+      "bytes": 39621,
+      "sha256": "23a04fbfadc0b67a13fb3272753a44a8344f1d72bdd14bf74e69214a5a1aaa2e"
+    },
+    {
+      "path": "assets/meshopt_decoder.module-BkEQAzru.js",
+      "bytes": 22098,
+      "sha256": "faadf24c3ffbc0169b6d6b40e66e248895041532a4bfd544e728422e51be5097"
+    },
+    {
+      "path": "audio/body-brush.wav",
+      "bytes": 141164,
+      "sha256": "5a8baf06f97b462f30846bb20b02f76854cd64a4435dd7f285f8396206447731"
+    },
+    {
+      "path": "audio/carrot-chew.wav",
+      "bytes": 132344,
+      "sha256": "b244dd96fd84ea42d493ae1df52c237d2383a8605212d2b0687b2080d7efb07c"
+    },
+    {
+      "path": "audio/CREDITS.md",
+      "bytes": 1517,
+      "sha256": "bda2d3d2af8c7fe824dad58499a2e90f6527b1a18a88967d21cb7b8b11ec0e4f"
+    },
+    {
+      "path": "audio/curry-comb.wav",
+      "bytes": 141164,
+      "sha256": "3d0a28932a19f4b9ff0dcff1aadf003ffbc96a2b4b21b52af9573384c53225b9"
+    },
+    {
+      "path": "audio/door-creak.wav",
+      "bytes": 52964,
+      "sha256": "d844e2100da8109c4d299e56609778ed404b53f371357635b414f3e060cbcb80"
+    },
+    {
+      "path": "audio/gentle-stream.wav",
+      "bytes": 264644,
+      "sha256": "950c4c77e404b7957663871fd301b5b8f21c9425754c9aa70b298a3172bc3b1a"
+    },
+    {
+      "path": "audio/hoof-brush.wav",
+      "bytes": 141164,
+      "sha256": "dce884de7738f7dc80f18aea29ef96134f051c5d0e0b59497f5b8db199f8eb3a"
+    },
+    {
+      "path": "audio/mane-comb.wav",
+      "bytes": 141164,
+      "sha256": "d611a57500571a083b8de10903e95b93dc191342e0e65103a94a711bbcc0b62e"
+    },
+    {
+      "path": "audio/sources.json",
+      "bytes": 6530,
+      "sha256": "9b69467b41a15b9c198590841d0af62d9667d40b6e5a963eb313e1eee8dde85e"
+    },
+    {
+      "path": "fonts/baloo2-METADATA.pb",
+      "bytes": 1021,
+      "sha256": "75ee7c6bd15a6981db588fa89f74eebe0c7fa292843e3f1263905118da2a0caf"
+    },
+    {
+      "path": "fonts/baloo2-OFL.txt",
+      "bytes": 4384,
+      "sha256": "ad09b05dc8bc678c9daf7c4c5f7ef1f55e5726127f4330b2e98e40b9dffcb860"
+    },
+    {
+      "path": "fonts/Baloo2.ttf",
+      "bytes": 683200,
+      "sha256": "d47a6852548059b1db49a1319d06d499d546c3fa2237cf9eee9c43c8abb025c2"
+    },
+    {
+      "path": "fonts/outfit-METADATA.pb",
+      "bytes": 835,
+      "sha256": "4cd9d2154f15495ca97de561060d535eaba9f7007be4a87e40f3b58ea8111cf2"
+    },
+    {
+      "path": "fonts/outfit-OFL.txt",
+      "bytes": 4389,
+      "sha256": "c676351bf8576b9aba743cd5eaa8c0e7ee0d51f805d720447b4df4ddb6a2e416"
+    },
+    {
+      "path": "fonts/Outfit.ttf",
+      "bytes": 110884,
+      "sha256": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade"
+    },
+    {
+      "path": "fonts/sources.json",
+      "bytes": 1927,
+      "sha256": "832fd0d1dbd4a8ef5cad0604ea71ccc624cac18cb86a02664d0f795e6bae7e38"
+    },
+    {
+      "path": "index.html",
+      "bytes": 14094,
+      "sha256": "34022c5db928e09ccc962c2b70ba37a113ffe62a49ce07d755f64ac36e8cdf86"
+    },
+    {
+      "path": "info/datenschutz-en.html",
+      "bytes": 5527,
+      "sha256": "98ad4f8314cfa4114904af210c206d9e5b7720af3d89ac9bae87cfaef858e10e"
+    },
+    {
+      "path": "info/datenschutz.html",
+      "bytes": 5835,
+      "sha256": "88d366cb615c60cc1d6b12dce381ae832d77db9b7afe9201d7242188d91bb385"
+    },
+    {
+      "path": "info/impressum-en.html",
+      "bytes": 1170,
+      "sha256": "f8303170fc12971068c1389a6b56f20d0d7e20b6f4cbae59db3eaa92db693792"
+    },
+    {
+      "path": "info/impressum.html",
+      "bytes": 1215,
+      "sha256": "f73efc457529b1ae9d7a5cf82f0063a95203ed97ec9fffcb907c80214eb12339"
+    },
+    {
+      "path": "info/info.css",
+      "bytes": 2255,
+      "sha256": "32feef03a75652f03c910ba2adceea557d7473ea59ade892908a32dfdeb7e3ed"
+    },
+    {
+      "path": "info/lizenzen-en.html",
+      "bytes": 3051,
+      "sha256": "ce8bf3a6dc91909c645c17ca17aafff79eb079fe9531f5dec68a2018ac544bc5"
+    },
+    {
+      "path": "info/lizenzen.html",
+      "bytes": 3124,
+      "sha256": "29889feabbe89ac1e9313ef6a1c1e92a2654f2b95d9f23ef0afa9336164f506b"
+    },
+    {
+      "path": "info/uebersicht-en.html",
+      "bytes": 3083,
+      "sha256": "d4a2a4c35023241def12a8109fe64ed88cd653b936448e4947ce066d05c946b1"
+    },
+    {
+      "path": "info/uebersicht.html",
+      "bytes": 3225,
+      "sha256": "750aaf7d9677281fcdb83c3d69f11c24e21558e4da623e203af031d1e6aa8dd9"
+    },
+    {
+      "path": "licenses/meshoptimizer-MIT.txt",
+      "bytes": 1079,
+      "sha256": "d1bc307ff896c7fc65e3ff4823cc478194f7a5bc6436f99534ebede4d9e2017a"
+    },
+    {
+      "path": "licenses/three-MIT.txt",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "licenses/vite-MIT.txt",
+      "bytes": 1162,
+      "sha256": "e373c2e74cd342b9e74d0b8813a8fddf3c9788515669a79c2ac238195673d38b"
+    },
+    {
+      "path": "models/biene/bee-optimized.glb",
+      "bytes": 2297716,
+      "sha256": "5fc17de7067ce141bac85b74e2a7ec026598752980ebff0dffe00b25df3d3670"
+    },
+    {
+      "path": "models/palme/palmtree_2-optimized.glb",
+      "bytes": 2666552,
+      "sha256": "c6ddf59a19505df5aa9c2afea2f2a3d0f39e8b6823d6cb53b39c866cf4e51882"
+    },
+    {
+      "path": "models/pony/golden-mane-pony_2.glb",
+      "bytes": 26587460,
+      "sha256": "f3a71cb95dae87323d3fe0c664cb63fe5b6ad1b80353850d5b754a8ab647277c"
+    },
+    {
+      "path": "models/putzhilfen/hoofilou-portrait.png",
+      "bytes": 330319,
+      "sha256": "09e7d308299b8b0dd8a486e77b4fdba63ac13e460651858bfcad16fc13c4da93"
+    },
+    {
+      "path": "README.de.md",
+      "bytes": 2272,
+      "sha256": "247ca6d3f7fd7725f1ba84ede5c7892a717550ef564aae39ea87b4f05d862234"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2154,
+      "sha256": "59100ec0cbfcf6219b526d836d7fec2b1778946ce9db2df4cde653b2c44da74b"
+    },
+    {
+      "path": "screenshots/carrot-race-en.png",
+      "bytes": 415315,
+      "sha256": "7aa10017209bac04cde034ad2ed647ffbb36e729c28709edcc3b51bae992b8c7"
+    },
+    {
+      "path": "screenshots/carrot-race.png",
+      "bytes": 371781,
+      "sha256": "cbe980ee472a11786cd079190618db872d8b2aa18f106026ee7f908315047e73"
+    },
+    {
+      "path": "screenshots/pony-meadow-en.png",
+      "bytes": 585965,
+      "sha256": "dfdf623293c7159e9a06e2369be7247492e9d39c5b7a0e6801ab97764955d74f"
+    },
+    {
+      "path": "screenshots/pony-meadow-readme-en.png",
+      "bytes": 756300,
+      "sha256": "176fc34ee93935d94e29ba44ebe82b74080459966f8056f1890946a05e887f33"
+    },
+    {
+      "path": "screenshots/pony-meadow-readme.png",
+      "bytes": 715791,
+      "sha256": "b172718b14a0223ce390f9c5b5466bf224a36e78f69db38b14e314681b67cedb"
+    },
+    {
+      "path": "screenshots/pony-meadow.png",
+      "bytes": 585965,
+      "sha256": "dfdf623293c7159e9a06e2369be7247492e9d39c5b7a0e6801ab97764955d74f"
+    },
+    {
+      "path": "screenshots/tree-stable-en.png",
+      "bytes": 631838,
+      "sha256": "012022df3e9c4e77a88ffdd4cdc6425a73729f57d60cece3c6d22b0ebc14d391"
+    },
+    {
+      "path": "screenshots/tree-stable.png",
+      "bytes": 546899,
+      "sha256": "f547a3ea3b699defe4dabbe025e74a1879b4f39358e8e7b98ac58b2277f74829"
+    },
+    {
+      "path": "ui/hoofilou-trot.png",
+      "bytes": 47316,
+      "sha256": "053baf901d7d753302509a0199cd097f0878a9a08d131efcd5512e020fe3109f"
+    }
+  ],
+  "totalBytes": 39424627,
+  "sourceMaps": false
+}
