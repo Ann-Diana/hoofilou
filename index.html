@@ -8,7 +8,7 @@
     />
     <title>Hoofilou</title>
     <meta name="theme-color" content="#bdeee4" />
-    <link rel="icon" type="image/png" href="/hoofilou/models/putzhilfen/hoofilou-portrait.png" />
+    <link rel="icon" type="image/png" href="/models/putzhilfen/hoofilou-portrait.png" />
     <style>
       html, body { margin: 0; background: #bdeee4; color: #143057; }
       #loading-screen { position: fixed; inset: 0; z-index: 1000; display: grid; place-content: center; gap: 20px; padding: 24px; text-align: center; background: linear-gradient(150deg, #d9f8f1, #bce9f2); font: 16px system-ui, sans-serif; }
@@ -17,10 +17,10 @@
       .loading-bar { width: min(240px, 70vw); height: 8px; margin: auto; border-radius: 20px; background: #fff9; overflow: hidden; }
       .loading-bar::after { content: ""; display: block; width: 40%; height: 100%; border-radius: inherit; background: #b55391; animation: loading-slide 1.6s ease-in-out infinite alternate; }
       .loading-track { position: relative; width: min(240px, 70vw); margin: auto; padding-top: 96px; }
-      #start-button::before { --mini-width: 128px; position: absolute; width: var(--mini-width); height: calc(var(--mini-width) * .75); left: 50%; bottom: 8px; transform: translateX(-50%); background: url("/hoofilou/ui/hoofilou-trot.png") 0 0 / calc(var(--mini-width) * 8) auto no-repeat; animation: mini-trot .72s steps(8) infinite; pointer-events: none; }
+      #start-button::before { --mini-width: 128px; position: absolute; width: var(--mini-width); height: calc(var(--mini-width) * .75); left: 50%; bottom: 8px; transform: translateX(-50%); background: url("/ui/hoofilou-trot.png") 0 0 / calc(var(--mini-width) * 8) auto no-repeat; animation: mini-trot .72s steps(8) infinite; pointer-events: none; }
       .loading-walker { position: absolute; bottom: 8px; left: 0; width: 40%; height: 96px; animation: loading-slide 1.6s ease-in-out infinite alternate; will-change: transform; pointer-events: none; }
       .loading-pony { position: absolute; left: 50%; width: 128px; height: 96px; overflow: hidden; transform: translateX(-50%); animation: loading-facing 3.2s linear infinite; will-change: transform; }
-      .loading-pony-frames { display: block; width: 1024px; height: 96px; background: url("/hoofilou/ui/hoofilou-trot.png") 0 0 / 1024px 96px no-repeat; animation: loading-trot .64s steps(8) infinite; will-change: transform; }
+      .loading-pony-frames { display: block; width: 1024px; height: 96px; background: url("/ui/hoofilou-trot.png") 0 0 / 1024px 96px no-repeat; animation: loading-trot .64s steps(8) infinite; will-change: transform; }
       @keyframes loading-trot { to { transform: translate3d(-100%, 0, 0); } }
       @keyframes loading-facing { 0%, 45% { transform: translateX(-50%) scaleX(1); } 50%, 95% { transform: translateX(-50%) scaleX(-1); } 100% { transform: translateX(-50%) scaleX(1); } }
       @keyframes mini-trot { to { background-position: calc(var(--mini-width) * -8) 0; } }
@@ -37,12 +37,12 @@
     </style>
     <link
       rel="preload"
-      href="/hoofilou/models/pony/golden-mane-pony_2.glb?v=2026-06-23-2"
+      href="/models/pony/golden-mane-pony_2.glb?v=2026-06-23-2"
       as="fetch"
       type="model/gltf-binary"
       crossorigin
     />
-    <script type="module" crossorigin src="/hoofilou/assets/index-CJDFwnWX.js"></script>
+    <script type="module" crossorigin src="/assets/index-CAEmgOcn.js"></script>
   </head>
   <body class="name-entry-mode is-loading">
     <section id="loading-screen" role="status" aria-live="polite">
@@ -102,10 +102,10 @@
 
       <button id="start-button" class="start-button glass" type="button">Start</button>
       <nav id="entry-information" class="entry-information glass" aria-label="Informationen">
-        <a data-info-page="uebersicht" href="/hoofilou/info/uebersicht.html" target="_blank" rel="noopener">Übersicht</a>
-        <a data-info-page="impressum" href="/hoofilou/info/impressum.html" target="_blank" rel="noopener">Impressum</a>
-        <a data-info-page="datenschutz" href="/hoofilou/info/datenschutz.html" target="_blank" rel="noopener">Datenschutz</a>
-        <a data-info-page="lizenzen" href="/hoofilou/info/lizenzen.html" target="_blank" rel="noopener">Lizenzen</a>
+        <a data-info-page="uebersicht" href="/info/uebersicht.html" target="_blank" rel="noopener">Übersicht</a>
+        <a data-info-page="impressum" href="/info/impressum.html" target="_blank" rel="noopener">Impressum</a>
+        <a data-info-page="datenschutz" href="/info/datenschutz.html" target="_blank" rel="noopener">Datenschutz</a>
+        <a data-info-page="lizenzen" href="/info/lizenzen.html" target="_blank" rel="noopener">Lizenzen</a>
         <span id="age-rating">Ab 6 Jahren – Alterseinstufung durch die Anbieterin</span>
       </nav>
       <div id="care-guide" aria-label="Greife den Striegel." hidden><span aria-hidden="true">🤚</span></div>
@@ -134,10 +134,10 @@
       </div>
         <small id="run-status" class="menu-visually-hidden" role="status" aria-live="polite">Deine Runde wird lokal gesichert.</small>
         <nav class="information-links" aria-label="Informationen">
-          <a data-info-page="uebersicht" href="/hoofilou/info/uebersicht.html" target="_blank" rel="noopener">Übersicht</a>
-        <a data-info-page="impressum" href="/hoofilou/info/impressum.html" target="_blank" rel="noopener">Impressum</a>
-          <a data-info-page="datenschutz" href="/hoofilou/info/datenschutz.html" target="_blank" rel="noopener">Datenschutz</a>
-          <a data-info-page="lizenzen" href="/hoofilou/info/lizenzen.html" target="_blank" rel="noopener">Lizenzen</a>
+          <a data-info-page="uebersicht" href="/info/uebersicht.html" target="_blank" rel="noopener">Übersicht</a>
+        <a data-info-page="impressum" href="/info/impressum.html" target="_blank" rel="noopener">Impressum</a>
+          <a data-info-page="datenschutz" href="/info/datenschutz.html" target="_blank" rel="noopener">Datenschutz</a>
+          <a data-info-page="lizenzen" href="/info/lizenzen.html" target="_blank" rel="noopener">Lizenzen</a>
         </nav>
       </section>
       <dialog id="new-round-dialog" aria-labelledby="new-round-title" aria-describedby="new-round-description">

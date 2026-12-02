@@ -2,7 +2,7 @@
 
 [English](README.md) · **Deutsch**
 
-## [▶ Los geht’s – Hoofilou spielen](https://ann-diana.github.io/hoofilou/)
+## [▶ Los geht’s – Hoofilou spielen](https://hoofilou.de/)
 
 Ein kleines Pony, drei bunte Welten und überall etwas zu entdecken.
 
@@ -38,6 +38,6 @@ Hoofilou ist ab 6 Jahren gedacht. Dein Fortschritt und deine persönlichen Highs
 
 Viel Spaß mit Hoofilou! 🐴💛
 
-[Übersicht](https://ann-diana.github.io/hoofilou/info/uebersicht.html) · [Impressum](https://ann-diana.github.io/hoofilou/info/impressum.html) · [Datenschutz](https://ann-diana.github.io/hoofilou/info/datenschutz.html) · [Lizenzen und Quellen](https://ann-diana.github.io/hoofilou/info/lizenzen.html)
+[Übersicht](https://hoofilou.de/info/uebersicht.html) · [Impressum](https://hoofilou.de/info/impressum.html) · [Datenschutz](https://hoofilou.de/info/datenschutz.html) · [Lizenzen und Quellen](https://hoofilou.de/info/lizenzen.html)
 
 © 2026 Annette-D. Majchrowicz

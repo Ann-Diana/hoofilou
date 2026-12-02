@@ -2,9 +2,9 @@
   "format": 1,
   "game": "Hoofilou",
   "version": "0.1.0",
-  "candidate": "pages-mobile-21-production-final",
+  "candidate": "pages-domain-22-production-final",
   "variant": "production",
-  "base": "/hoofilou/",
+  "base": "/",
   "files": [
     {
       "path": ".nojekyll",
@@ -12,24 +12,24 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "assets/GLTFLoader-2SkzYP8J.js",
+      "path": "assets/GLTFLoader-B_jeZ1SK.js",
       "bytes": 44801,
-      "sha256": "4a7a9ada48b4e86d1c1f905d2925611e7065f1357bd68aac7f116655a8d8e253"
+      "sha256": "a4b576f3888e98c4a1adb0f38435b27c7884b276cd5d4b002d71612dda989cfd"
     },
     {
-      "path": "assets/index-CJDFwnWX.js",
-      "bytes": 2797,
-      "sha256": "3c2dc56d894197b01a3aa896d22364137b365454fb0bd79b94725733815895f5"
+      "path": "assets/index-CAEmgOcn.js",
+      "bytes": 2788,
+      "sha256": "b74af37a522d3bc896679ac24105f560ad38e3b8311c1e9789827f9e19970060"
     },
     {
-      "path": "assets/main-CzidPGZO.js",
-      "bytes": 896471,
-      "sha256": "9ccc76da19abf02d2df24c564643761151bee3381876a0fabb061fdd9941d092"
+      "path": "assets/main-Bo6ylolo.css",
+      "bytes": 39603,
+      "sha256": "b52c2e791acb00e4f398000ff99c2e48651e784d880af0137d9908797fd86fde"
     },
     {
-      "path": "assets/main-DqmJBu5Q.css",
-      "bytes": 39621,
-      "sha256": "23a04fbfadc0b67a13fb3272753a44a8344f1d72bdd14bf74e69214a5a1aaa2e"
+      "path": "assets/main-DG8DiuFs.js",
+      "bytes": 896462,
+      "sha256": "201b83663e7310831752ede057c941bee8483eb1e9dd1811939e8f7fdaff9887"
     },
     {
       "path": "assets/meshopt_decoder.module-BkEQAzru.js",
@@ -82,6 +82,11 @@
       "sha256": "9b69467b41a15b9c198590841d0af62d9667d40b6e5a963eb313e1eee8dde85e"
     },
     {
+      "path": "CNAME",
+      "bytes": 12,
+      "sha256": "fb08ee2326f6e7ea2d99231d4b81335ac6bca388ffecb59515ea17631cf00375"
+    },
+    {
       "path": "fonts/baloo2-METADATA.pb",
       "bytes": 1021,
       "sha256": "75ee7c6bd15a6981db588fa89f74eebe0c7fa292843e3f1263905118da2a0caf"
@@ -118,8 +123,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 14094,
-      "sha256": "34022c5db928e09ccc962c2b70ba37a113ffe62a49ce07d755f64ac36e8cdf86"
+      "bytes": 13977,
+      "sha256": "4ee44cac744da20821a3b230ba1c846de75f47abde3cb8619c5b260026def8f9"
     },
     {
       "path": "info/datenschutz-en.html",
@@ -203,13 +208,13 @@
     },
     {
       "path": "README.de.md",
-      "bytes": 2272,
-      "sha256": "247ca6d3f7fd7725f1ba84ede5c7892a717550ef564aae39ea87b4f05d862234"
+      "bytes": 2187,
+      "sha256": "fb109bfde458fcdeafc3051472e83151dd95bfcf51355e3e531724d7e57037c6"
     },
     {
       "path": "README.md",
-      "bytes": 2154,
-      "sha256": "59100ec0cbfcf6219b526d836d7fec2b1778946ce9db2df4cde653b2c44da74b"
+      "bytes": 2069,
+      "sha256": "335fc5c093167cf48df55f19ea19e4b9aaa087df6e492f7aa3ff091f04cc0fb6"
     },
     {
       "path": "screenshots/carrot-race-en.png",
@@ -257,6 +262,6 @@
       "sha256": "053baf901d7d753302509a0199cd097f0878a9a08d131efcd5512e020fe3109f"
     }
   ],
-  "totalBytes": 39424627,
+  "totalBytes": 39424316,
   "sourceMaps": false
 }

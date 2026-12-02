@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](README.de.md)
 
-## [▶ Play Hoofilou](https://ann-diana.github.io/hoofilou/)
+## [▶ Play Hoofilou](https://hoofilou.de/)
 
 A little pony, three colourful worlds and something to discover everywhere.
 
@@ -38,6 +38,6 @@ Hoofilou is intended for ages 6 and up. Your progress and personal best scores s
 
 Have fun with Hoofilou! 🐴💛
 
-[Overview](https://ann-diana.github.io/hoofilou/info/uebersicht-en.html) · [Legal notice](https://ann-diana.github.io/hoofilou/info/impressum-en.html) · [Privacy](https://ann-diana.github.io/hoofilou/info/datenschutz-en.html) · [Licences and sources](https://ann-diana.github.io/hoofilou/info/lizenzen-en.html)
+[Overview](https://hoofilou.de/info/uebersicht-en.html) · [Legal notice](https://hoofilou.de/info/impressum-en.html) · [Privacy](https://hoofilou.de/info/datenschutz-en.html) · [Licences and sources](https://hoofilou.de/info/lizenzen-en.html)
 
 © 2026 Annette-D. Majchrowicz
