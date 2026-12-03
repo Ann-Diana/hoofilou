@@ -1,4 +1,4 @@
-# Hoofilou 🐴🌈
+# ![Hoofilou](ui/hoofilou-readme.svg)
 
 [English](README.md) · **Deutsch**
 

@@ -8,12 +8,37 @@
     />
     <title>Hoofilou</title>
     <meta name="theme-color" content="#bdeee4" />
-    <link rel="icon" type="image/png" href="/models/putzhilfen/hoofilou-portrait.png" />
+    <meta name="description" content="Hoofilou – ein kleines Pony, drei bunte Welten. Kostenloses Ponyspiel im Browser, ohne Werbung und ohne Anmeldung." />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Hoofilou" />
+    <meta property="og:title" content="Hoofilou" />
+    <meta property="og:description" content="Ein kleines Pony, drei bunte Welten. Kostenloses Ponyspiel im Browser, ohne Werbung und ohne Anmeldung." />
+    <meta property="og:url" content="https://hoofilou.de/" />
+    <meta property="og:image" content="https://hoofilou.de/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Hoofilou-Logo mit dem Satz: Ein kleines Pony, drei bunte Welten" />
+    <meta property="og:locale" content="de_DE" />
+    <meta name="twitter:card" content="summary_large_image" />
     <style>
       html, body { margin: 0; background: #bdeee4; color: #143057; }
       #loading-screen { position: fixed; inset: 0; z-index: 1000; display: grid; place-content: center; gap: 20px; padding: 24px; text-align: center; background: linear-gradient(150deg, #d9f8f1, #bce9f2); font: 16px system-ui, sans-serif; }
       #loading-screen[hidden] { display: none; }
-      #loading-screen h1 { font: 700 clamp(42px, 10vw, 64px) system-ui, sans-serif; margin: 0; letter-spacing: -.04em; }
+      #loading-screen { overflow-y: auto; }
+      .loading-logo { margin: 0; line-height: 0; }
+      .loading-logo svg { display: block; width: min(360px, 78vw); height: auto; margin: 0 auto; }
+      .loading-tagline { margin: -10px 0 0; font-size: clamp(16px, 4.2vw, 19px); font-weight: 600; }
+      .loading-promises { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
+      .loading-promises li { padding: 6px 13px; border-radius: 999px; background: #ffffffc0; font-size: 14px; font-weight: 600; }
+      .loading-promises li::before { content: "✓ "; color: #b55391; }
+      .loading-note { max-width: 320px; margin: 0 auto; font-size: 13.5px; line-height: 1.4; color: #143057c0; }
+      .loading-links { font-size: 13.5px; }
+      .loading-links a { color: inherit; text-underline-offset: 2px; }
+      .loading-error .loading-tagline, .loading-error .loading-promises, .loading-error .loading-note, .loading-error .loading-links { display: none; }
+      @media (max-height: 560px) { #loading-screen { gap: 10px; } .loading-logo svg { width: min(260px, 60vw); } .loading-note, .loading-links { display: none; } }
       .loading-bar { width: min(240px, 70vw); height: 8px; margin: auto; border-radius: 20px; background: #fff9; overflow: hidden; }
       .loading-bar::after { content: ""; display: block; width: 40%; height: 100%; border-radius: inherit; background: #b55391; animation: loading-slide 1.6s ease-in-out infinite alternate; }
       .loading-track { position: relative; width: min(240px, 70vw); margin: auto; padding-top: 96px; }
@@ -29,7 +54,7 @@
       .loading-error .loading-bar { display: none; }
       .loading-error .loading-track { display: none; }
       #loading-screen.loading-error { inset: auto 12px 120px auto; width: min(280px, calc(100vw - 76px)); gap: 12px; padding: 16px; border-radius: 20px; box-shadow: 0 8px 30px #14305722; pointer-events: none; }
-      #loading-screen.loading-error h1 { font-size: 24px; }
+      #loading-screen.loading-error .loading-logo svg { width: 150px; }
       #loading-screen.loading-error #loading-retry { pointer-events: auto; }
       body.is-loading #app { visibility: hidden; }
       @keyframes loading-slide { to { transform: translateX(150%); } }
@@ -42,15 +67,19 @@
       type="model/gltf-binary"
       crossorigin
     />
-    <script type="module" crossorigin src="/assets/index-CAEmgOcn.js"></script>
+    <script type="module" crossorigin src="/assets/index-DF7X8Hl-.js"></script>
   </head>
   <body class="name-entry-mode is-loading">
     <section id="loading-screen" role="status" aria-live="polite">
-      <h1>Hoofilou</h1>
+      <h1 class="loading-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 415 125" role="img" aria-label="Hoofilou" focusable="false"><title>Hoofilou</title><path fill="#143057" d="M26.75 100V29.4H42.5V100ZM70.5 100V29.4H86.25V100ZM36.15 70.5V56.95H75.65V70.5ZM210.8 100V47.25Q210.8 41.3 213.42 36.57Q216.05 31.85 220.88 29.07Q225.7 26.3 232.3 26.3Q237.3 26.3 241.02 27.95Q244.75 29.6 247.55 32.5L237.95 42.1Q237 41.1 235.75 40.57Q234.5 40.05 232.8 40.05Q229.65 40.05 227.88 41.82Q226.1 43.6 226.1 46.75V100ZM200.05 64.4V51.4H240.1V64.4ZM245.2 100V51.4H260.5V100ZM268.3 100V27.4H283.6V100ZM314.8 101.1Q307.25 101.1 301.23 97.75Q295.2 94.4 291.7 88.6Q288.2 82.8 288.2 75.6Q288.2 68.4 291.67 62.7Q295.15 57 301.17 53.65Q307.2 50.3 314.75 50.3Q322.35 50.3 328.35 53.62Q334.35 56.95 337.85 62.67Q341.35 68.4 341.35 75.6Q341.35 82.8 337.88 88.6Q334.4 94.4 328.4 97.75Q322.4 101.1 314.8 101.1ZM314.75 87.2Q318.05 87.2 320.55 85.75Q323.05 84.3 324.43 81.67Q325.8 79.05 325.8 75.65Q325.8 72.25 324.38 69.67Q322.95 67.1 320.5 65.65Q318.05 64.2 314.75 64.2Q311.55 64.2 309.05 65.67Q306.55 67.15 305.15 69.72Q303.75 72.3 303.75 75.7Q303.75 79.05 305.15 81.67Q306.55 84.3 309.05 85.75Q311.55 87.2 314.75 87.2ZM367.55 101.1Q360.92 101.1 355.76 98.35Q350.6 95.6 347.68 90.73Q344.75 85.87 344.75 79.56V51.4H360.05V79.4Q360.05 81.91 360.94 83.72Q361.84 85.53 363.54 86.52Q365.25 87.5 367.57 87.5Q371 87.5 373 85.35Q375 83.19 375 79.4V51.4H390.3V79.55Q390.3 85.95 387.4 90.8Q384.5 95.65 379.38 98.38Q374.26 101.1 367.55 101.1Z"/><path fill="#b55391" fill-rule="evenodd" d="M109.37 101.54A27.50 27.50 0 1 1 128.18 101.54L123.73 89.33A14.50 14.50 0 1 0 113.82 89.33ZM98.14 84.57a1.60 1.60 0 1 0 3.20 0a1.60 1.60 0 1 0 -3.20 0ZM136.21 84.57a1.60 1.60 0 1 0 3.20 0a1.60 1.60 0 1 0 -3.20 0ZM98.14 66.83a1.60 1.60 0 1 0 3.20 0a1.60 1.60 0 1 0 -3.20 0ZM136.21 66.83a1.60 1.60 0 1 0 3.20 0a1.60 1.60 0 1 0 -3.20 0ZM163.97 101.54A27.50 27.50 0 1 1 182.78 101.54L178.33 89.33A14.50 14.50 0 1 0 168.42 89.33ZM152.74 84.57a1.60 1.60 0 1 0 3.20 0a1.60 1.60 0 1 0 -3.20 0ZM190.81 84.57a1.60 1.60 0 1 0 3.20 0a1.60 1.60 0 1 0 -3.20 0ZM152.74 66.83a1.60 1.60 0 1 0 3.20 0a1.60 1.60 0 1 0 -3.20 0ZM190.81 66.83a1.60 1.60 0 1 0 3.20 0a1.60 1.60 0 1 0 -3.20 0Z"/><path fill="#f6b83c" d="M252.85 26.30L255.32 32.90L262.36 33.21L256.84 37.60L258.73 44.39L252.85 40.50L246.97 44.39L248.86 37.60L243.34 33.21L250.38 32.90Z"/></svg></h1>
+      <p class="loading-tagline" data-welcome="tagline">Ein kleines Pony, drei bunte Welten.</p>
       <div class="loading-track"><div class="loading-walker" aria-hidden="true"><div class="loading-pony"><span class="loading-pony-frames"></span></div></div><div class="loading-bar" role="progressbar" aria-label="Hoofilou lädt"></div></div>
+      <ul class="loading-promises"><li data-welcome="free">Kostenlos</li><li data-welcome="no-ads">Ohne Werbung</li><li data-welcome="no-sign-up">Ohne Anmeldung</li></ul>
+      <p class="loading-note" data-welcome="note">Beim ersten Besuch lädt Hoofilou rund 27&nbsp;MB. Im WLAN geht’s am schnellsten.</p>
       <p id="loading-message" hidden></p>
       <button id="loading-retry" type="button" hidden>Noch einmal versuchen</button>
       <noscript>Bitte aktiviere JavaScript, um Hoofilou zu spielen.</noscript>
+      <nav class="loading-links" aria-label="Informationen"><a data-welcome="overview" data-welcome-page href="/info/uebersicht.html" target="_blank" rel="noopener">Für Eltern und Schulen</a> · <a data-welcome="impressum" data-welcome-page href="/info/impressum.html" target="_blank" rel="noopener">Impressum</a> · <a data-welcome="datenschutz" data-welcome-page href="/info/datenschutz.html" target="_blank" rel="noopener">Datenschutz</a></nav>
     </section>
     <div id="app" inert>
       <canvas id="game" aria-label="Hoofilou Spielansicht"></canvas>
