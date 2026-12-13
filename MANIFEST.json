@@ -2,7 +2,7 @@
   "format": 1,
   "game": "Hoofilou",
   "version": "0.1.0",
-  "candidate": "pages-seo-24-production-final",
+  "candidate": "pages-profile-25-production-final",
   "variant": "production",
   "base": "/",
   "files": [
@@ -163,8 +163,8 @@
     },
     {
       "path": "info/info.css",
-      "bytes": 2255,
-      "sha256": "32feef03a75652f03c910ba2adceea557d7473ea59ade892908a32dfdeb7e3ed"
+      "bytes": 2698,
+      "sha256": "8918f42f68058abc7a8e7ad4db9ca571bdf40d83deeeac70b724ee50f497836a"
     },
     {
       "path": "info/lizenzen-en.html",
@@ -178,13 +178,13 @@
     },
     {
       "path": "info/uebersicht-en.html",
-      "bytes": 3732,
-      "sha256": "f2dc1e3421d735c09b0702aadc92a278b447227b088bbfa837e3b4681775dd29"
+      "bytes": 4308,
+      "sha256": "4d5a2f688c26d40002499f5fc5fbf5cc134390742f08f80d8cfd22fa1c3db610"
     },
     {
       "path": "info/uebersicht.html",
-      "bytes": 3870,
-      "sha256": "cc482c4e27c4f53ae9e1e3f0b310921aa17393449df14523e676652ca98a81f6"
+      "bytes": 4445,
+      "sha256": "73c5111492957505171a7d0e52aebbca3a816c5b2dcea1683bbcdffc59d121e2"
     },
     {
       "path": "licenses/meshoptimizer-MIT.txt",
@@ -287,6 +287,21 @@
       "sha256": "335592e7cfac6672e8951ea5dfa56ff6765af59307c2485fa77ad2e62736a016"
     },
     {
+      "path": "social/github.png",
+      "bytes": 6087,
+      "sha256": "d461b407b14b1c198128a84ce0462672d7292309fbe6e2257945a189e2e5a462"
+    },
+    {
+      "path": "social/linkedin.png",
+      "bytes": 10900,
+      "sha256": "0cec3829a6fb1fb2f6ef058c53c2879ea27c6130cc38747ad223c026a60ecc95"
+    },
+    {
+      "path": "social/xing.png",
+      "bytes": 8631,
+      "sha256": "1bff58e5af1d4184a5a455744fbf1184e15dde7dea8907f8fd70bbd04d71ea87"
+    },
+    {
       "path": "ui/hoofilou-logo.svg",
       "bytes": 2397,
       "sha256": "3ea5345c855a4537d17633fdaca308c3cf00b1ea5a83442ae8f1dcbce3ce0d45"
@@ -302,6 +317,6 @@
       "sha256": "053baf901d7d753302509a0199cd097f0878a9a08d131efcd5512e020fe3109f"
     }
   ],
-  "totalBytes": 39655544,
+  "totalBytes": 39682756,
   "sourceMaps": false
 }
